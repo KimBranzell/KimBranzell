@@ -15,13 +15,13 @@ My name is Kim Branzell, I'm a self-learned full-stack developer, currently work
 <!--START_SECTION:waka-->
 
 ```txt
-From: 28 June 2026 - To: 05 July 2026
+From: 29 June 2026 - To: 06 July 2026
 
-PHP          1 hr 57 mins          ███████████▓░░░░░░░░░░░░░   47.25 %
-Markdown     34 mins               ███▓░░░░░░░░░░░░░░░░░░░░░   14.01 %
-SCSS         24 mins               ██▒░░░░░░░░░░░░░░░░░░░░░░   09.93 %
-JSON         23 mins               ██▒░░░░░░░░░░░░░░░░░░░░░░   09.31 %
-Twig         22 mins               ██▒░░░░░░░░░░░░░░░░░░░░░░   09.01 %
+PHP                  2 hrs 11 mins         ███████▒░░░░░░░░░░░░░░░░░   29.89 %
+SCSS                 1 hr 26 mins          █████░░░░░░░░░░░░░░░░░░░░   19.82 %
+Markdown             1 hr 24 mins          ████▓░░░░░░░░░░░░░░░░░░░░   19.23 %
+JSON                 53 mins               ███░░░░░░░░░░░░░░░░░░░░░░   12.23 %
+JavaScript           41 mins               ██▒░░░░░░░░░░░░░░░░░░░░░░   09.35 %
 ```
 
 <!--END_SECTION:waka-->
