@@ -12,20 +12,6 @@ My name is Kim Branzell, I'm a self-learned full-stack developer, currently work
 #### Coding
 [![WordPress](https://img.shields.io/badge/WordPress-%2321759B.svg?logo=wordpress&logoColor=white)](#) [![PHP](https://img.shields.io/badge/php-%23777BB4.svg?&logo=php&logoColor=white)](#) [![Laravel](https://img.shields.io/badge/Laravel-%23FF2D20.svg?logo=laravel&logoColor=white)](#) [![Symfony](https://img.shields.io/badge/Symfony-black?logo=symfony)](#) [![Svelte](https://img.shields.io/badge/Svelte-%23f1413d.svg?logo=svelte&logoColor=white)](#) [![HTML](https://img.shields.io/badge/HTML-%23E34F26.svg?logo=html5&logoColor=white)](#) [![CSS](https://img.shields.io/badge/CSS-1572B6?logo=css3&logoColor=fff)](#) [![Sass](https://img.shields.io/badge/Sass-C69?logo=sass&logoColor=fff)](#) [![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=000)](#) [![MySQL](https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=fff)](#) [![Astro](https://img.shields.io/badge/Astro-BC52EE?logo=astro&logoColor=fff)](#) 
 
-<!--START_SECTION:waka-->
-
-```txt
-From: 05 July 2026 - To: 12 July 2026
-
-Markdown             4 hrs 59 mins         ██████████▓░░░░░░░░░░░░░░   42.70 %
-PHP                  1 hr 37 mins          ███▒░░░░░░░░░░░░░░░░░░░░░   13.85 %
-SCSS                 1 hr 24 mins          ███░░░░░░░░░░░░░░░░░░░░░░   12.03 %
-JSON                 1 hr 16 mins          ██▓░░░░░░░░░░░░░░░░░░░░░░   10.93 %
-JavaScript           1 hr 7 mins           ██▒░░░░░░░░░░░░░░░░░░░░░░   09.62 %
-```
-
-<!--END_SECTION:waka-->
-
 <!--
 **KimBranzell/KimBranzell** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
